@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:44:12+00:00",
+  "updatedAt": "2026-11-28T16:45:20+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -1776,6 +1776,15 @@
       "awayScore": 3
     },
     {
+      "id": "PHL-2026-169",
+      "league": "PHL",
+      "home": "Номад",
+      "away": "Бейбарыс",
+      "date": "2026-12-01T14:00:00+05:00",
+      "status": "scheduled",
+      "watch": "https://pro.ligasy.kz/ru/schedule"
+    },
+    {
       "id": "PHL-2026-170",
       "league": "PHL",
       "home": "Горняк",
@@ -1785,11 +1794,11 @@
       "watch": "https://pro.ligasy.kz/ru/schedule"
     },
     {
-      "id": "PHL-2026-169",
+      "id": "PHL-2026-171",
       "league": "PHL",
       "home": "Номад",
       "away": "Бейбарыс",
-      "date": "2026-12-01T19:00:00+05:00",
+      "date": "2026-12-02T14:00:00+05:00",
       "status": "scheduled",
       "watch": "https://pro.ligasy.kz/ru/schedule"
     },
@@ -1798,15 +1807,6 @@
       "league": "PHL",
       "home": "Горняк",
       "away": "Актобе",
-      "date": "2026-12-02T19:00:00+05:00",
-      "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
-    },
-    {
-      "id": "PHL-2026-171",
-      "league": "PHL",
-      "home": "Номад",
-      "away": "Бейбарыс",
       "date": "2026-12-02T19:00:00+05:00",
       "status": "scheduled",
       "watch": "https://pro.ligasy.kz/ru/schedule"
