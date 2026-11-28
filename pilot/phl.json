@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T16:45:20+00:00",
+  "updatedAt": "2026-11-28T19:50:34+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -1737,7 +1737,7 @@
       "home": "Арлан",
       "away": "Номад",
       "date": "2026-11-28T17:00:00+05:00",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://pro.ligasy.kz/ru/schedule",
       "homeScore": 1,
       "awayScore": 2
@@ -1748,7 +1748,7 @@
       "home": "Сарыарка",
       "away": "Торпедо",
       "date": "2026-11-28T17:00:00+05:00",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://pro.ligasy.kz/ru/schedule",
       "homeScore": 1,
       "awayScore": 4
@@ -1759,7 +1759,7 @@
       "home": "Горняк",
       "away": "Бейбарыс",
       "date": "2026-11-28T17:00:00+05:00",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://pro.ligasy.kz/ru/schedule",
       "homeScore": 4,
       "awayScore": 6
@@ -1770,7 +1770,7 @@
       "home": "Кулагер",
       "away": "Актобе",
       "date": "2026-11-28T17:00:00+05:00",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://pro.ligasy.kz/ru/schedule",
       "homeScore": 5,
       "awayScore": 3

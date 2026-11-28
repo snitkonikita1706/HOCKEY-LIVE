@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T12:19:37+00:00",
+  "updatedAt": "2026-11-28T19:50:34+00:00",
   "description": "Official match-specific YouTube embeds sourced from pro.ligasy.kz; a scheduled video is not proof that it is live.",
   "games": {
     "PHL-2026-141": {
@@ -312,6 +312,66 @@
       "youtubeId": "BLkfOjzSTRI",
       "source": "https://www.youtube.com/watch?v=BLkfOjzSTRI",
       "label": "Официальная трансляция: Горняк — Бейбарыс, 28.11.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-196": {
+      "youtubeId": "NPC6PjMvVIA",
+      "source": "https://www.youtube.com/watch?v=NPC6PjMvVIA",
+      "label": "Официальная трансляция: Арлан — Торпедо, 22.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-193": {
+      "youtubeId": "JvNcCFRWYNo",
+      "source": "https://www.youtube.com/watch?v=JvNcCFRWYNo",
+      "label": "Официальная трансляция: Арлан — Торпедо, 21.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-197": {
+      "youtubeId": "mpIMp9xlTUs",
+      "source": "https://www.youtube.com/watch?v=mpIMp9xlTUs",
+      "label": "Официальная трансляция: Кулагер — Горняк, 22.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-194": {
+      "youtubeId": "PCdQKGCzqXA",
+      "source": "https://www.youtube.com/watch?v=PCdQKGCzqXA",
+      "label": "Официальная трансляция: Кулагер — Горняк, 21.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-198": {
+      "youtubeId": "BOM51Nlc-GE",
+      "source": "https://www.youtube.com/watch?v=BOM51Nlc-GE",
+      "label": "Официальная трансляция: Сарыарка — Номад, 22.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-195": {
+      "youtubeId": "mUAw-6JVduw",
+      "source": "https://www.youtube.com/watch?v=mUAw-6JVduw",
+      "label": "Официальная трансляция: Сарыарка — Номад, 21.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-191": {
+      "youtubeId": "m7mPBppu16Q",
+      "source": "https://www.youtube.com/watch?v=m7mPBppu16Q",
+      "label": "Официальная трансляция: Бейбарыс — Иртыш, 21.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-189": {
+      "youtubeId": "YtUzTxr1kJQ",
+      "source": "https://www.youtube.com/watch?v=YtUzTxr1kJQ",
+      "label": "Официальная трансляция: Бейбарыс — Иртыш, 20.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-192": {
+      "youtubeId": "WGHlmSfeE-g",
+      "source": "https://www.youtube.com/watch?v=WGHlmSfeE-g",
+      "label": "Официальная трансляция: Актобе — Алматы, 21.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-190": {
+      "youtubeId": "M3qS_Pv-71g",
+      "source": "https://www.youtube.com/watch?v=M3qS_Pv-71g",
+      "label": "Официальная трансляция: Актобе — Алматы, 20.12.2026",
       "kind": "broadcast"
     }
   }
