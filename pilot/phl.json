@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T07:05:28+00:00",
+  "updatedAt": "2026-11-28T14:46:17+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -1747,7 +1747,9 @@
       "away": "Торпедо",
       "date": "2026-11-28T17:00:00+05:00",
       "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
+      "watch": "https://pro.ligasy.kz/ru/schedule",
+      "homeScore": 1,
+      "awayScore": 4
     },
     {
       "id": "PHL-2026-164",
@@ -1756,7 +1758,9 @@
       "away": "Бейбарыс",
       "date": "2026-11-28T17:00:00+05:00",
       "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
+      "watch": "https://pro.ligasy.kz/ru/schedule",
+      "homeScore": 4,
+      "awayScore": 6
     },
     {
       "id": "PHL-2026-163",
@@ -1765,7 +1769,9 @@
       "away": "Актобе",
       "date": "2026-11-28T17:00:00+05:00",
       "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
+      "watch": "https://pro.ligasy.kz/ru/schedule",
+      "homeScore": 5,
+      "awayScore": 3
     },
     {
       "id": "PHL-2026-170",
