@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:46:35+00:00",
+  "updatedAt": "2026-12-01T16:58:14+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -1793,7 +1793,9 @@
       "away": "Актобе",
       "date": "2026-12-01T19:00:00+05:00",
       "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
+      "watch": "https://pro.ligasy.kz/ru/schedule",
+      "homeScore": 4,
+      "awayScore": 2
     },
     {
       "id": "PHL-2026-171",
