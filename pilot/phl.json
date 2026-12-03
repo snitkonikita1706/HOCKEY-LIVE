@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:24:45+00:00",
+  "updatedAt": "2026-12-03T18:30:48+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -1826,7 +1826,9 @@
       "away": "Сарыарка",
       "date": "2026-12-03T19:30:00+05:00",
       "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
+      "watch": "https://pro.ligasy.kz/ru/schedule",
+      "homeScore": 1,
+      "awayScore": 8
     },
     {
       "id": "PHL-2026-108",
