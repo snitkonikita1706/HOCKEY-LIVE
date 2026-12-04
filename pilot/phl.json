@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:36:38+00:00",
+  "updatedAt": "2026-12-04T11:29:38+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -1837,7 +1837,9 @@
       "away": "Номад",
       "date": "2026-12-04T14:00:00+05:00",
       "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
+      "watch": "https://pro.ligasy.kz/ru/schedule",
+      "homeScore": 3,
+      "awayScore": 1
     },
     {
       "id": "PHL-2026-177",
