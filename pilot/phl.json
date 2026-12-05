@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:47:27+00:00",
+  "updatedAt": "2026-12-05T19:52:56+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -1869,7 +1869,7 @@
       "home": "Кулагер",
       "away": "Арлан",
       "date": "2026-12-05T17:00:00+05:00",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://pro.ligasy.kz/ru/schedule",
       "homeScore": 2,
       "awayScore": 4

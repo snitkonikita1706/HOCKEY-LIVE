@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T19:50:34+00:00",
+  "updatedAt": "2026-12-05T19:52:56+00:00",
   "description": "Official match-specific YouTube embeds sourced from pro.ligasy.kz; a scheduled video is not proof that it is live.",
   "games": {
     "PHL-2026-141": {
@@ -372,6 +372,54 @@
       "youtubeId": "M3qS_Pv-71g",
       "source": "https://www.youtube.com/watch?v=M3qS_Pv-71g",
       "label": "Официальная трансляция: Актобе — Алматы, 20.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-206": {
+      "youtubeId": "jY692T5R1B4",
+      "source": "https://www.youtube.com/watch?v=jY692T5R1B4",
+      "label": "Официальная трансляция: Алматы — Арлан, 26.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-202": {
+      "youtubeId": "2JHdS8BttLo",
+      "source": "https://www.youtube.com/watch?v=2JHdS8BttLo",
+      "label": "Официальная трансляция: Алматы — Арлан, 25.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-207": {
+      "youtubeId": "PlJ9zl9Rfvg",
+      "source": "https://www.youtube.com/watch?v=PlJ9zl9Rfvg",
+      "label": "Официальная трансляция: Горняк — Кулагер, 26.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-203": {
+      "youtubeId": "XduocfcAuPA",
+      "source": "https://www.youtube.com/watch?v=XduocfcAuPA",
+      "label": "Официальная трансляция: Горняк — Кулагер, 25.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-208": {
+      "youtubeId": "E-9ASlbqeVY",
+      "source": "https://www.youtube.com/watch?v=E-9ASlbqeVY",
+      "label": "Официальная трансляция: Номад — Иртыш, 26.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-204": {
+      "youtubeId": "tSX-kix3oqE",
+      "source": "https://www.youtube.com/watch?v=tSX-kix3oqE",
+      "label": "Официальная трансляция: Номад — Иртыш, 25.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-200": {
+      "youtubeId": "skkCGXfYdwE",
+      "source": "https://www.youtube.com/watch?v=skkCGXfYdwE",
+      "label": "Официальная трансляция: Актобе — Бейбарыс, 25.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-199": {
+      "youtubeId": "vRxjx-jmggw",
+      "source": "https://www.youtube.com/watch?v=vRxjx-jmggw",
+      "label": "Официальная трансляция: Актобе — Бейбарыс, 24.12.2026",
       "kind": "broadcast"
     }
   }
