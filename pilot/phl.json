@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T17:00:01+00:00",
+  "updatedAt": "2026-12-11T19:58:01+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -1880,7 +1880,7 @@
       "home": "Алматы",
       "away": "Иртыш",
       "date": "2026-12-11T19:00:00+05:00",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://pro.ligasy.kz/ru/schedule",
       "homeScore": 9,
       "awayScore": 1
