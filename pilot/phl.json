@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:01:51+00:00",
+  "updatedAt": "2026-12-11T17:00:01+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -1881,7 +1881,9 @@
       "away": "Иртыш",
       "date": "2026-12-11T19:00:00+05:00",
       "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
+      "watch": "https://pro.ligasy.kz/ru/schedule",
+      "homeScore": 9,
+      "awayScore": 1
     },
     {
       "id": "PHL-2026-168",
