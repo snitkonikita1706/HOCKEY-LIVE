@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:58:01+00:00",
+  "updatedAt": "2026-12-13T01:02:45+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -1891,6 +1891,17 @@
       "home": "Алматы",
       "away": "Иртыш",
       "date": "2026-12-12T15:00:00+05:00",
+      "status": "done",
+      "watch": "https://pro.ligasy.kz/ru/schedule",
+      "homeScore": 13,
+      "awayScore": 4
+    },
+    {
+      "id": "PHL-2026-179",
+      "league": "PHL",
+      "home": "Бейбарыс",
+      "away": "Алматы",
+      "date": "2026-12-16T17:00:00+05:00",
       "status": "scheduled",
       "watch": "https://pro.ligasy.kz/ru/schedule"
     },
@@ -1899,16 +1910,7 @@
       "league": "PHL",
       "home": "Актобе",
       "away": "Иртыш",
-      "date": "2026-12-16T17:00:00+05:00",
-      "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
-    },
-    {
-      "id": "PHL-2026-179",
-      "league": "PHL",
-      "home": "Бейбарыс",
-      "away": "Алматы",
-      "date": "2026-12-16T17:00:00+05:00",
+      "date": "2026-12-16T19:00:00+05:00",
       "status": "scheduled",
       "watch": "https://pro.ligasy.kz/ru/schedule"
     },
