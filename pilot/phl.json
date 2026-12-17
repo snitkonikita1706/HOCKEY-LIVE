@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:48:11+00:00",
+  "updatedAt": "2026-12-17T00:50:22+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -1902,7 +1902,7 @@
       "home": "Бейбарыс",
       "away": "Алматы",
       "date": "2026-12-16T17:00:00+05:00",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://pro.ligasy.kz/ru/schedule",
       "homeScore": 3,
       "awayScore": 4
@@ -1913,7 +1913,7 @@
       "home": "Актобе",
       "away": "Иртыш",
       "date": "2026-12-16T19:00:00+05:00",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://pro.ligasy.kz/ru/schedule",
       "homeScore": 6,
       "awayScore": 1
