@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:12:29+00:00",
+  "updatedAt": "2026-12-25T21:29:02+00:00",
   "season": "2026/27",
   "source": "https://pro.ligasy.kz/ru/schedule",
   "live": false,
@@ -2142,8 +2142,10 @@
       "home": "Горняк",
       "away": "Кулагер",
       "date": "2026-12-25T19:00:00+05:00",
-      "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
+      "status": "done",
+      "watch": "https://pro.ligasy.kz/ru/schedule",
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "id": "PHL-2026-200",
@@ -2151,8 +2153,10 @@
       "home": "Актобе",
       "away": "Бейбарыс",
       "date": "2026-12-25T19:00:00+05:00",
-      "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
+      "status": "done",
+      "watch": "https://pro.ligasy.kz/ru/schedule",
+      "homeScore": 2,
+      "awayScore": 6
     },
     {
       "id": "PHL-2026-202",
@@ -2160,8 +2164,10 @@
       "home": "Алматы",
       "away": "Арлан",
       "date": "2026-12-25T19:30:00+05:00",
-      "status": "scheduled",
-      "watch": "https://pro.ligasy.kz/ru/schedule"
+      "status": "done",
+      "watch": "https://pro.ligasy.kz/ru/schedule",
+      "homeScore": 5,
+      "awayScore": 2
     },
     {
       "id": "PHL-2026-208",
