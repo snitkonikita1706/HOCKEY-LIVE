@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:44:07.529527+00:00",
+  "updatedAt": "2026-12-26T01:13:00.718042+00:00",
   "source": "KHL Webcaster mobile scoreboard",
   "games": [
     {
@@ -814,7 +814,7 @@
       "khlId": "902407",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -837,7 +837,7 @@
       "khlId": "902405",
       "broadcastMeta": {
         "hd": false,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -860,7 +860,7 @@
       "khlId": "902406",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -883,7 +883,7 @@
       "khlId": "902404",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -906,7 +906,7 @@
       "khlId": "902403",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -929,7 +929,7 @@
       "khlId": "902408",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
