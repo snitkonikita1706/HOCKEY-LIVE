@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:52:56+00:00",
+  "updatedAt": "2026-12-26T14:48:13+00:00",
   "description": "Official match-specific YouTube embeds sourced from pro.ligasy.kz; a scheduled video is not proof that it is live.",
   "games": {
     "PHL-2026-141": {
@@ -420,6 +420,12 @@
       "youtubeId": "vRxjx-jmggw",
       "source": "https://www.youtube.com/watch?v=vRxjx-jmggw",
       "label": "Официальная трансляция: Актобе — Бейбарыс, 24.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-201": {
+      "youtubeId": "FLxSzTSCoe0",
+      "source": "https://www.youtube.com/watch?v=FLxSzTSCoe0",
+      "label": "Официальная трансляция: Торпедо — Сарыарка, 26.12.2026",
       "kind": "broadcast"
     }
   }
