@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:48:13+00:00",
+  "updatedAt": "2026-12-27T16:30:21+00:00",
   "description": "Official match-specific YouTube embeds sourced from pro.ligasy.kz; a scheduled video is not proof that it is live.",
   "games": {
     "PHL-2026-141": {
@@ -426,6 +426,12 @@
       "youtubeId": "FLxSzTSCoe0",
       "source": "https://www.youtube.com/watch?v=FLxSzTSCoe0",
       "label": "Официальная трансляция: Торпедо — Сарыарка, 26.12.2026",
+      "kind": "broadcast"
+    },
+    "PHL-2026-205": {
+      "youtubeId": "8-96Zf9ABMQ",
+      "source": "https://www.youtube.com/watch?v=8-96Zf9ABMQ",
+      "label": "Официальная трансляция: Торпедо — Сарыарка, 27.12.2026",
       "kind": "broadcast"
     }
   }
