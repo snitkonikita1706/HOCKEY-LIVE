@@ -1,76 +1,7 @@
 {
-  "updatedAt": "2026-12-28T11:35:40.513115+00:00",
+  "updatedAt": "2026-12-28T22:30:17.634099+00:00",
   "source": "KHL Webcaster mobile scoreboard",
   "games": [
-    {
-      "league": "KHL",
-      "id": "902378",
-      "webcasterId": "3001671",
-      "khlId": "902378",
-      "broadcastMeta": {
-        "hd": true,
-        "commentator": true,
-        "hasVideo": false,
-        "freeFlag": false,
-        "yandexRights": true,
-        "eventType": 18
-      },
-      "home": "Сибирь",
-      "away": "Адмирал",
-      "homeLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/24/original/sibir_rus__200x200.png",
-      "awayLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdg/team_pics/61/original/admiral_2024_200x200.png",
-      "homeScore": 5,
-      "awayScore": 2,
-      "time": "2026-12-21T12:30:00Z",
-      "status": "done",
-      "watch": "https://www.khl.ru/calendar/"
-    },
-    {
-      "league": "KHL",
-      "id": "902379",
-      "webcasterId": "3001675",
-      "khlId": "902379",
-      "broadcastMeta": {
-        "hd": true,
-        "commentator": true,
-        "hasVideo": false,
-        "freeFlag": false,
-        "yandexRights": true,
-        "eventType": 18
-      },
-      "home": "Динамо Мн",
-      "away": "Салават Юлаев",
-      "homeLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
-      "awayLogo": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/32/original/salavat_yulaev_2020__200x200.png",
-      "homeScore": 5,
-      "awayScore": 1,
-      "time": "2026-12-21T16:10:00Z",
-      "status": "done",
-      "watch": "https://www.khl.ru/calendar/"
-    },
-    {
-      "league": "KHL",
-      "id": "902377",
-      "webcasterId": "3001667",
-      "khlId": "902377",
-      "broadcastMeta": {
-        "hd": true,
-        "commentator": true,
-        "hasVideo": false,
-        "freeFlag": false,
-        "yandexRights": true,
-        "eventType": 18
-      },
-      "home": "Драконы",
-      "away": "ХК Сочи",
-      "homeLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdh/team_pics/315/original/Shanghai_Dragons_2026_500x500_NEW_(1).png",
-      "awayLogo": "https://thumbs.webcaster.pro/rec-2-13.webcaster.pro/fc/sda/team_pics/113/original/hc_sochi_2024__200x200_new.png",
-      "homeScore": 2,
-      "awayScore": 4,
-      "time": "2026-12-21T16:30:00Z",
-      "status": "done",
-      "watch": "https://www.khl.ru/calendar/"
-    },
     {
       "league": "KHL",
       "id": "902381",
@@ -634,7 +565,7 @@
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
-        "eventType": 24
+        "eventType": 18
       },
       "home": "Адмирал",
       "away": "ХК Сочи",
@@ -643,7 +574,7 @@
       "homeScore": 2,
       "awayScore": 1,
       "time": "2026-12-28T09:30:00Z",
-      "status": "live",
+      "status": "done",
       "watch": "https://www.khl.ru/calendar/"
     },
     {
@@ -657,16 +588,16 @@
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
-        "eventType": 24
+        "eventType": 18
       },
       "home": "Салават Юлаев",
       "away": "Металлург Мг",
       "homeLogo": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/32/original/salavat_yulaev_2020__200x200.png",
       "awayLogo": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/30/original/metallurg_mg_2020__200x200.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 1,
+      "awayScore": 2,
       "time": "2026-12-28T14:00:00Z",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://www.khl.ru/calendar/"
     },
     {
@@ -680,16 +611,16 @@
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
-        "eventType": 24
+        "eventType": 18
       },
       "home": "Локомотив",
       "away": "Лада",
       "homeLogo": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/26/original/lokomotiv_2022__200x200.png",
       "awayLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdn/team_pics/105/original/Lada_logo_2026_200x200_NEW.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 3,
+      "awayScore": 1,
       "time": "2026-12-28T16:00:00Z",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://www.khl.ru/calendar/"
     },
     {
@@ -703,16 +634,16 @@
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
-        "eventType": 24
+        "eventType": 18
       },
       "home": "Торпедо",
       "away": "Ак Барс",
       "homeLogo": "https://thumbs.webcaster.pro/rec-2-10.webcaster.pro/fc/sdc/team_pics/22/original/Torpedo_2025_200x200_NEW.png",
       "awayLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/40/original/ak_bars_2022__200x200.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 6,
       "time": "2026-12-28T16:30:00Z",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://www.khl.ru/calendar/"
     },
     {
@@ -726,16 +657,16 @@
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
-        "eventType": 24
+        "eventType": 18
       },
       "home": "Динамо Мн",
       "away": "Северсталь",
       "homeLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
       "awayLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/42/original/severstal_2021__200x200.png",
-      "homeScore": null,
-      "awayScore": null,
+      "homeScore": 2,
+      "awayScore": 0,
       "time": "2026-12-28T16:30:00Z",
-      "status": "scheduled",
+      "status": "done",
       "watch": "https://www.khl.ru/calendar/"
     },
     {
@@ -745,7 +676,7 @@
       "khlId": "902409",
       "broadcastMeta": {
         "hd": false,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -768,7 +699,7 @@
       "khlId": "902411",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -791,7 +722,7 @@
       "khlId": "902410",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -814,7 +745,7 @@
       "khlId": "902412",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -837,7 +768,7 @@
       "khlId": "902415",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -859,8 +790,8 @@
       "webcasterId": "3001823",
       "khlId": "902416",
       "broadcastMeta": {
-        "hd": false,
-        "commentator": false,
+        "hd": true,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -882,8 +813,8 @@
       "webcasterId": "3001815",
       "khlId": "902414",
       "broadcastMeta": {
-        "hd": false,
-        "commentator": false,
+        "hd": true,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -906,7 +837,7 @@
       "khlId": "902413",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -929,7 +860,7 @@
       "khlId": "902417",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -952,7 +883,7 @@
       "khlId": "902418",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -975,7 +906,7 @@
       "khlId": "902423",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -998,7 +929,7 @@
       "khlId": "902420",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -1021,7 +952,7 @@
       "khlId": "902421",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -1044,7 +975,7 @@
       "khlId": "902419",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -1067,7 +998,7 @@
       "khlId": "902422",
       "broadcastMeta": {
         "hd": true,
-        "commentator": false,
+        "commentator": true,
         "hasVideo": false,
         "freeFlag": false,
         "yandexRights": true,
@@ -1954,6 +1885,121 @@
       "homeScore": null,
       "awayScore": null,
       "time": "2027-01-13T09:30:00Z",
+      "status": "scheduled",
+      "watch": "https://www.khl.ru/calendar/"
+    },
+    {
+      "league": "KHL",
+      "id": "902464",
+      "webcasterId": "3002015",
+      "khlId": "902464",
+      "broadcastMeta": {
+        "hd": true,
+        "commentator": false,
+        "hasVideo": false,
+        "freeFlag": false,
+        "yandexRights": true,
+        "eventType": 24
+      },
+      "home": "Автомобилист",
+      "away": "Трактор",
+      "homeLogo": "https://thumbs.webcaster.pro/rec-2-10.webcaster.pro/fc/sdc/team_pics/56/original/avtomobilist__200x200.png",
+      "awayLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdb/team_pics/28/original/traktor_2020__200x200.png",
+      "homeScore": null,
+      "awayScore": null,
+      "time": "2027-01-13T14:00:00Z",
+      "status": "scheduled",
+      "watch": "https://www.khl.ru/calendar/"
+    },
+    {
+      "league": "KHL",
+      "id": "902466",
+      "webcasterId": "3002023",
+      "khlId": "902466",
+      "broadcastMeta": {
+        "hd": true,
+        "commentator": false,
+        "hasVideo": false,
+        "freeFlag": false,
+        "yandexRights": true,
+        "eventType": 24
+      },
+      "home": "Салават Юлаев",
+      "away": "Локомотив",
+      "homeLogo": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/32/original/salavat_yulaev_2020__200x200.png",
+      "awayLogo": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/26/original/lokomotiv_2022__200x200.png",
+      "homeScore": null,
+      "awayScore": null,
+      "time": "2027-01-13T14:00:00Z",
+      "status": "scheduled",
+      "watch": "https://www.khl.ru/calendar/"
+    },
+    {
+      "league": "KHL",
+      "id": "902461",
+      "webcasterId": "3002003",
+      "khlId": "902461",
+      "broadcastMeta": {
+        "hd": true,
+        "commentator": false,
+        "hasVideo": false,
+        "freeFlag": false,
+        "yandexRights": true,
+        "eventType": 24
+      },
+      "home": "Динамо М",
+      "away": "Северсталь",
+      "homeLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdi/team_pics/8/original/dynamo_msk_2019__200x200.png",
+      "awayLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/42/original/severstal_2021__200x200.png",
+      "homeScore": null,
+      "awayScore": null,
+      "time": "2027-01-13T16:30:00Z",
+      "status": "scheduled",
+      "watch": "https://www.khl.ru/calendar/"
+    },
+    {
+      "league": "KHL",
+      "id": "902462",
+      "webcasterId": "3002007",
+      "khlId": "902462",
+      "broadcastMeta": {
+        "hd": true,
+        "commentator": false,
+        "hasVideo": false,
+        "freeFlag": false,
+        "yandexRights": true,
+        "eventType": 24
+      },
+      "home": "ЦСКА",
+      "away": "ХК Сочи",
+      "homeLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/16/original/cska_2016_rus__200x200.png",
+      "awayLogo": "https://thumbs.webcaster.pro/rec-2-13.webcaster.pro/fc/sda/team_pics/113/original/hc_sochi_2024__200x200_new.png",
+      "homeScore": null,
+      "awayScore": null,
+      "time": "2027-01-13T16:30:00Z",
+      "status": "scheduled",
+      "watch": "https://www.khl.ru/calendar/"
+    },
+    {
+      "league": "KHL",
+      "id": "902465",
+      "webcasterId": "3002019",
+      "khlId": "902465",
+      "broadcastMeta": {
+        "hd": true,
+        "commentator": false,
+        "hasVideo": false,
+        "freeFlag": false,
+        "yandexRights": true,
+        "eventType": 24
+      },
+      "home": "СКА",
+      "away": "Авангард",
+      "homeLogo": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdd/team_pics/44/original/SKA_logo_2025_RU_200x200_NEW.png",
+      "awayLogo": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdh/team_pics/10/original/Avangard_2026_500x500_NEW.png",
+      "homeScore": null,
+      "awayScore": null,
+      "time": "2027-01-13T16:30:00Z",
       "status": "scheduled",
       "watch": "https://www.khl.ru/calendar/"
     }
